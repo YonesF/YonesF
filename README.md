@@ -1,20 +1,41 @@
-# Hei, jeg er Yones Feili :D
-**Junior utvikler & KI Ingeniør** 
+![Biscuit, an orange tabby, asleep across a purple keyboard under a starry sky.](./biscuit.webp)
 
-## Ferdigheter
-* **Geodata, databaser og verktøy:** SQL/MariaDB, PostGIS, MapLibre GL JS, Git/GitHub og Azure/CI/CD.
-* **Programmering (under aktiv læring):** JavaScript, C#/.NET og Python. Jeg bruker disse i egne prosjekter og bygger gradvis mer selvstendig kodeerfaring.
-* **KI & Produkt:** Generativ KI og nye modeller, AI-assistert utvikling, rapid prototyping, systemdesign, UI/UX og kvalitetssikring. (Agentisk koding)
-* **Språk:** Norsk (flytende) og engelsk (flytende). Og masse mer :)
----
-## Høydepunkter, erfaring og utdanning
-* **Praksis / Internship hos Kartverket (2026–nå):** Arbeider i et nasjonalt geospatialt teknologimiljø i Kristiansand med KI.
-* **Expo Challenge:** 2 ganger seier med teamet i 2 forskjellige emner.
-* **AI Lab:** Følger nye KI-modeller og verktøy tett og tester dem løpende i prototyper, utviklingsflyt, analyse og validering.
-* **Utdanning:** Bachelorstudier i IT og informasjonssystemer ved Universitetet i Agder (UiA), 2024–2027.
-* **Sertifisering:** Microsoft AI Skills Fest 2026 (utstedt av Microsoft i juni 2026) og Google Foundations of Cybersecurity (utstedt av Google i mai 2026).
+<h2 align="center">Shh… the maintainer is asleep.</h2>
 
----
-## Kontakt meg
-* **Portefølje:** [yonesf.github.io/Portfolio](https://yonesf.github.io/Portfolio/)
-* **E-post:** [yonesmf@uia.no](mailto:yonesmf@uia.no)
+<p align="center">I write the code. Biscuit decides when I get the keyboard back.</p>
+
+<details>
+<summary>🐾 &nbsp;<b>Scratch behind his ears</b></summary>
+
+He starts purring and rolls onto his back.
+
+<details>
+<summary>Rub the belly</summary>
+
+`403 Forbidden` · That was a trap.
+
+</details>
+</details>
+
+<details>
+<summary>⌨️ &nbsp;<b>Slide the keyboard out</b></summary>
+
+One paw twitches. A new commit appears.
+
+```diff
+- sleep(8)
++ sleep(8888888888888888)
+```
+
+</details>
+
+<details>
+<summary>📦 &nbsp;<b>Set down an empty box</b></summary>
+
+![Biscuit fast asleep in the cardboard box, leaving the keyboard free.](./biscuit-in-a-box.webp)
+
+**Keyboard unlocked.** Biscuit is now running in a container.
+
+</details>
+
+<p align="center"><sub>↓ Things I built on the spare keyboard ↓</sub></p>
