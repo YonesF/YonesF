@@ -1,6 +1,6 @@
 ![A skeleton in a white Anonymous mask and purple headset plays on a laptop. Green flames rise from both eyes.](./one-more-game.webp)
 
-<h2 align="center">“One more game.”</h2>
+<h2 align="center">“One more game :D”</h2>
 
 <p align="center">I still had skin when I said that.</p>
 
